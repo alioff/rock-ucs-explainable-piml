@@ -3,7 +3,7 @@
 Code-only repository for predicting intact rock Uniaxial Compressive Strength (UCS) from rapid non-destructive / index tests ($R_L$, $V_p$, $I_{s(50)}$, and optional $\text{BPI}$).
 
 ## Highlights
-- **Physics-Informed Feature Engineering:** Combines log-transformed index properties, empirical $k \cdot I_{s(50)}$ priors, and coupled acoustic–rebound indices ($I_{AR} = R_L \cdot V_p / 1000$).
+- **Physics-Informed Feature Engineering:** Combines log-transformed index properties, empirical $k \cdot I_{s(50)}$ priors, and coupled acoustic-rebound indices ($I_{AR} = R_L \cdot V_p / 1000$).
 - **Log-Space Stacking + ARD-GPR Uncertainty Decomposition:** Tunes XGBoost, LightGBM, CatBoost, Random Forest, and Gradient Boosting on $\log(\text{UCS})$ with a Ridge meta-learner, paired with an ARD Matérn-5/2 Gaussian Process separating epistemic ($\sigma_{\text{epistemic}}$) and aleatoric ($\sigma_{\text{aleatoric}}$) variance.
 - **Split Conformal Prediction:** Calibrates distribution-free 68% and 95% prediction intervals.
 - **Explainability & Monotonicity Verification:** Includes SHAP, PDP + ICE curves, geomechanical KMeans regime clustering, and `scripts/verify_monotonicity.py`.

@@ -1,11 +1,11 @@
 """
-Monotonicity Verification Figure — Fixed version
+Monotonicity verification figure.
 """
 
 import os
 import numpy as np
 import matplotlib
-matplotlib.use("Agg")   # <-- forces non-interactive backend; critical fix
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 # ---------------------------------------------------------------

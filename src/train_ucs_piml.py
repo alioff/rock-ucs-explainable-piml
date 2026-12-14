@@ -2,12 +2,11 @@
 """
 Explainable & Uncertainty-Calibrated Physics-Informed ML for Rock UCS Prediction
 
-Upgraded release version:
 - Coupled petrophysical feature engineering (I_AR = R_L * V_p / 1000, log transforms, k * Is50 prior)
 - 5-fold tuned base learners (XGBoost, LightGBM, CatBoost, RF, GBR) + log-space Ridge stacking
 - ARD Matérn-5/2 GPR epistemic vs. aleatoric variance decomposition
 - Split Conformal Prediction (68% and 95% intervals)
-- SHAP + manual PDP/ICE + KMeans regime clustering (fixed log-scale consistency)
+- SHAP + manual PDP/ICE + KMeans regime clustering
 """
 
 import argparse
